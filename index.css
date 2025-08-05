@@ -1,0 +1,132 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "gt-super", Georgia, Cambria, "Times New Roman", Times, serif;
+    background-color: #F7F4ED;
+}
+
+header {
+    width: 90%;
+    margin: auto;
+}
+
+header nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 1.5rem 1rem 1.5rem 0rem;
+}
+
+nav .compName a,
+nav .compName h2 {
+    text-decoration: none;
+    color: #242424;
+}
+
+header nav .compMenu ul {
+    display: flex;
+    gap: 2rem;
+
+}
+
+.compMenu ul li,
+.compMenu ul li a {
+    text-decoration: none;
+    list-style: none;
+    color: black;
+    font-size: 14px;
+
+}
+
+.gsBTN {
+    background-color: black !important;
+    border: 1px solid black;
+    padding: .7rem;
+    color: white !important;
+    border-radius: 20px;
+}
+
+hr {
+    border: 1px solid rgba(0, 0, 0, 0.467);
+}
+
+
+.mainContent {
+    display: flex;
+    align-items: center;
+    max-width: 95vw;
+    width: 95%;
+    margin-left: auto;
+    justify-content: space-between;
+
+}
+
+.mc-right {
+    width: 400px;
+
+}
+
+.mc-right img {
+    width: 100%;
+}
+
+.mc-left {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.mc-left h1 {
+    font-size: 120px;
+    color: #242424;
+    font-weight: 500;
+    word-spacing: -11px;
+    letter-spacing: -3px;
+    line-height: .9;
+}
+
+.mc-left p {
+    font-size: 20px;
+}
+
+.mc-left a {
+    display: flex;
+    font-size: 20px;
+    border: 1px solid black;
+    padding: 1rem;
+    width: 27%;
+    background-color: black;
+    color: white;
+    text-decoration: none;
+    border-radius: 20px;
+    align-items: center;
+    justify-content: center;
+
+}
+
+footer {
+    z-index: 999;
+    border: 1px solid black;
+    padding: 1.97rem 0;
+    position: absolute;
+    width: 100%;
+    bottom: 0;
+}
+
+footer ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+    gap: 1rem;
+    background-color: transparent;
+}
+
+footer ul * {
+    background-color: transparent;
+}
+footer ul li a {
+    text-decoration: none;
+    color: #6B6B6B;
+    font-size: 13px;
+}

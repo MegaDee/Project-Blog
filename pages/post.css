@@ -1,0 +1,107 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header Styles */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background-color: #fff;
+    border-bottom: 1px solid #ddd;
+}
+
+header .navleft {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+header .navright {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+header h2 {
+    font-size: 1.5rem;
+    color: #333;
+}
+
+header span {
+    font-size: 0.9rem;
+    color: #777;
+}
+
+header .notification {
+    width: 30px;
+    height: 30px;
+    background-color: #ddd;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+header .userprofile {
+    width: 30px;
+    height: 30px;
+    background-color: #ddd;
+    border-radius: 50%;
+}
+
+/* Main Content Styles */
+main {
+    padding: 2rem;
+}
+
+main input[type="text"],
+main textarea {
+    width: 100%;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+main input[type="text"]::placeholder,
+main textarea::placeholder {
+    color: #999;
+}
+
+main input[type="text"]:focus,
+main textarea:focus {
+    outline: none;
+    border-color: #007bff;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+
+/* Textarea Specific Styles */
+main textarea {
+    height: 300px; /* Adjust height as needed */
+    resize: vertical; /* Allows vertical resizing */
+}
+
+main button {
+    padding: 0.5rem 1rem;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+main button:hover {
+    background-color: #0056b3;
+}

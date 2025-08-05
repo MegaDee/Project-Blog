@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign In - Bumble</title>
+    <link rel="stylesheet" href="./signinform.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css" integrity="sha512-5Hs3dF2AEPkpNAR7UiOHba+lRSJNeM2ECkwxUIxC1Q/FLycGTbNapWXB4tP889k5T5Ju8fs4b1P5z/iB4nMfSQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div class="topper">
+        <h2>Sign in with email</h2>
+        <p>Enter the email and password associated with your account.</p>
+    </div>
+    <div class="formContent">
+        <form id="signinForm">
+            <label for="email">Your email</label>
+            <input type="email" id="email" placeholder="Email" required>
+
+            <label for="password">Password</label>
+            <input type="password" id="password" placeholder="Password" required>
+
+            <button type="submit">Continue</button>
+            <a href="./signup.html"> <i class="fa-solid fa-angle-left"></i> Don't have an account? Sign up</a>
+        </form>
+    </div>
+    <script type="module" src="./signinform.js"></script>
+</body>
+</html>

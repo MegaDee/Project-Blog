@@ -1,0 +1,219 @@
+:root {
+    --primary-color: #007bff;
+    --border-radius: 5px;
+}
+
+.image ul {
+    display: none;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: var(--border-radius);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    list-style: none;
+    padding: 0.5rem 0;
+    z-index: 10;
+    width: 150px;
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    opacity: 0;
+    transform: translateY(-10px);
+}
+
+.image ul.show {
+    display: block;
+    opacity: 1;
+    transform: translateY(0);
+}
+
+body {
+    margin: 0;
+    padding-top: 10px;
+    color: #2e323c;
+    background: #f5f6fa;
+    position: relative;
+    height: 100%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+header {
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    padding: 1rem;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav {
+    display: flex !important;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.leftheader {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.leftheader h2 {
+    font-size: 1.75rem;
+    color: #040404;
+}
+
+.rightheader {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.rightheader a {
+    text-decoration: none;
+    color: #555;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.95rem;
+    transition: color 0.3s ease;
+}
+
+.rightheader a:hover {
+    color: #007bff;
+}
+
+.rightheader .fa-regular.fa-bell {
+    cursor: pointer;
+    color: #555;
+    transition: color 0.3s ease;
+}
+
+.rightheader .fa-regular.fa-bell:hover {
+    color: #007bff;
+}
+
+.image {
+    position: relative;
+    cursor: pointer;
+}
+
+.image img {
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 50%;
+    border: 2px solid #007bff;
+}
+
+.image ul {
+    display: none;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    list-style: none;
+    padding: 0.5rem 0;
+    z-index: 10;
+    width: 150px;
+}
+
+.image ul li {
+    padding: 0.5rem 1rem;
+}
+
+.image ul li a {
+    text-decoration: none;
+    color: #333;
+    display: block;
+    transition: color 0.3s ease;
+}
+
+.image ul li a:hover {
+    color: #007bff;
+}
+
+main {
+    margin-top: 3rem;
+}
+
+.account-settings .user-profile {
+    margin: 0 0 1rem 0;
+    padding-bottom: 1rem;
+    text-align: center;
+}
+
+.account-settings .user-profile .user-avatar img {
+    width: 90px;
+    height: 90px;
+    border-radius: 100px;
+}
+
+.account-settings .user-profile h5.user-name {
+    margin: 0 0 0.5rem 0;
+    font-size: 1.25rem;
+    color: #333;
+}
+
+.account-settings .user-profile h6.user-email {
+    margin: 0;
+    font-size: 0.9rem;
+    font-weight: 400;
+    color: #777;
+}
+
+.form-control {
+    border: 1px solid #cfd1d8;
+    border-radius: 5px;
+    font-size: 0.9rem;
+    background: #ffffff;
+    color: #2e323c;
+    transition: border-color 0.3s ease;
+}
+
+.form-control:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+
+.card {
+    background: #ffffff;
+    border-radius: 10px;
+    border: 0;
+    margin-bottom: 1rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.btn-primary {
+    background-color: #007bff;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #0056b3;
+}
+
+.btn-secondary {
+    background-color: #6c757d;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.btn-secondary:hover {
+    background-color: #5a6268;
+}

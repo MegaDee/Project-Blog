@@ -1,0 +1,271 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f8f9fa;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header Styles */
+header {
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    padding: 1rem;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.leftheader {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.leftheader h2 {
+    font-size: 1.75rem;
+    color: #040404;
+}
+
+.searchbar {
+    position: relative;
+}
+
+.searchbar input {
+    padding: 0.6rem 2.5rem;
+    border-radius: 2rem;
+    border: 1px solid #ddd;
+    background-color: #f1f3f4;
+    font-size: 14px;
+    width: 200px;
+    transition: width 0.3s ease;
+}
+
+.searchbar input:focus {
+    width: 300px;
+    outline: none;
+    border-color: #007bff;
+}
+
+.fa-solid.fa-magnifying-glass {
+    position: absolute;
+    left: 0.7rem;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #666;
+}
+
+.rightheader {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.rightheader a {
+    text-decoration: none;
+    color: #555;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.95rem;
+    transition: color 0.3s ease;
+}
+
+.rightheader a:hover {
+    color: #007bff;
+}
+
+.rightheader .fa-regular.fa-bell {
+    cursor: pointer;
+    color: #555;
+    transition: color 0.3s ease;
+}
+
+.rightheader .fa-regular.fa-bell:hover {
+    color: #007bff;
+}
+
+.image {
+    position: relative;
+    cursor: pointer;
+}
+
+.image img {
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 50%;
+    border: 2px solid #007bff;
+}
+
+.image ul {
+    display: none;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    list-style: none;
+    padding: 0.5rem 0;
+    z-index: 10;
+    width: 150px;
+}
+
+.image ul li {
+    padding: 0.5rem 1rem;
+}
+
+.image ul li a {
+    text-decoration: none;
+    color: #333;
+    display: block;
+    transition: color 0.3s ease;
+}
+
+.image ul li a:hover {
+    color: #007bff;
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background-color: #ddd;
+    margin: 0;
+}
+
+/* Blog List Styles */
+#blogList {
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+.blog {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.blog:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.blog h3 {
+    font-size: 1.5rem;
+    margin-bottom: 0.75rem;
+    color: #007bff;
+}
+
+.blog p {
+    font-size: 1rem;
+    color: #555;
+    margin-bottom: 1rem;
+}
+
+.blog small {
+    font-size: 0.875rem;
+    color: #777;
+}
+
+/* Like and Comment Section */
+.like-section, .comment-section {
+    margin-top: 1rem;
+}
+
+.like-section button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #007bff;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.95rem;
+    transition: color 0.3s ease;
+}
+
+.like-section button:hover {
+    color: #0056b3;
+}
+
+.comment-section textarea {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    margin-top: 0.5rem;
+    font-size: 0.95rem;
+    resize: vertical;
+}
+
+.comment-section button {
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    padding: 0.5rem 1rem;
+    margin-top: 0.5rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.comment-section button:hover {
+    background-color: #0056b3;
+}
+
+.comment-list {
+    margin-top: 1rem;
+}
+
+.comment {
+    padding: 0.75rem;
+    border-bottom: 1px solid #ddd;
+}
+
+.comment:last-child {
+    border-bottom: none;
+}
+
+.comment small {
+    color: #777;
+}
+
+/* Blog Actions */
+.blog-actions {
+    margin-top: 1rem;
+    display: flex;
+    gap: 1rem;
+}
+
+.blog-actions button {
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.blog-actions button:hover {
+    background-color: #0056b3;
+}

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Bumble</title>
+    <link rel="stylesheet" href="./home.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css" integrity="sha512-5Hs3dF2AEPkpNAR7UiOHba+lRSJNeM2ECkwxUIxC1Q/FLycGTbNapWXB4tP889k5T5Ju8fs4b1P5z/iB4nMfSQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="leftheader">
+                <h2>Bumble</h2>
+                <div class="searchbar">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" placeholder="Search">
+                </div>
+            </div>
+            <div class="rightheader">
+                <a href="./post.html"><i class="fa-solid fa-pen-to-square"></i> Write</a>
+                <i class="fa-regular fa-bell"></i>
+                <div class="image" id="profileImage">
+                    <img src="../images/Avatar.jpg" alt="Profile">
+                    <ul id="profileDropdown">
+                        <li><a href="../profile.html">Profile</a></li>
+                        <li><a href="#" id="logoutButton">Log Out</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <hr>
+    <main>
+        <div id="blogList">
+            <!-- Blogs will be dynamically added here -->
+        </div>
+    </main>
+    <script type="module" src="./home.js"></script>
+</body>
+</html>

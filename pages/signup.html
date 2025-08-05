@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - Bumble</title>
+    <link rel="stylesheet" href="./signup.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css" integrity="sha512-5Hs3dF2AEPkpNAR7UiOHba+lRSJNeM2ECkwxUIxC1Q/FLycGTbNapWXB4tP889k5T5Ju8fs4b1P5z/iB4nMfSQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div class="topper">
+        <h2>Sign up with email</h2>
+        <p>Enter your details to create an account</p>
+    </div>
+    <div class="formContent">
+        <form id="signupForm">
+            <!-- Full Name -->
+            <label for="fullName">Full Name</label>
+            <input type="text" id="fullName" placeholder="Full Name" required>
+
+            <!-- Username -->
+            <label for="username">Username</label>
+            <input type="text" id="username" placeholder="Username" required>
+
+            <!-- Email -->
+            <label for="email">Your email</label>
+            <input type="email" id="email" placeholder="Email" required>
+
+            <!-- Phone -->
+            <label for="phone">Phone</label>
+            <input type="tel" id="phone" placeholder="Phone" required>
+
+            <!-- Password -->
+            <label for="password">Password</label>
+            <input type="password" id="password" placeholder="Password" required>
+
+            <!-- Confirm Password -->
+            <label for="confirmPassword">Confirm Password</label>
+            <input type="password" id="confirmPassword" placeholder="Confirm Password" required>
+
+            <!-- Submit Button -->
+            <button type="submit">Continue</button>
+            <a href="./started.html"> <i class="fa-solid fa-angle-left"></i> All sign up options</a>
+        </form>
+    </div>
+    <script type="module" src="./signup.js"></script>
+</body>
+</html>

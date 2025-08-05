@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile - Bumble</title>
+    <link rel="stylesheet" href="./profile.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css" integrity="sha512-5Hs3dF2AEPkpNAR7UiOHba+lRSJNeM2ECkwxUIxC1Q/FLycGTbNapWXB4tP889k5T5Ju8fs4b1P5z/iB4nMfSQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="leftheader">
+                <h2><a href="./pages/home.html">Bumble</a></h2>
+            </div>
+            <a href="./profile.html"></a>
+            <div class="rightheader">
+                <i class="fa-regular fa-bell"></i>
+                <div class="image" id="profileImage">
+                    <img src="../images/Avatar.jpg" alt="Profile" id="profilePicture">
+                    <ul id="profileDropdown">
+                        <li><a href="./pages/home.html">Home</a></li>
+                        <li><a href="#" id="logoutButton">Log Out</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <div class="container">
+            <div class="profile-card">
+                <div class="profile-header">
+                    <div class="profile-picture">
+                        <img src="https://bootdey.com/img/Content/avatar/avatar7.png" alt="Profile Picture" id="profilePictureDisplay">
+                        <input type="file" id="profilePictureUpload" accept="image/*" style="display: none;">
+                        <button id="uploadButton" class="btn btn-primary">Upload Picture</button>
+                    </div>
+                    <h2 id="profileName">User Name</h2>
+                    <p id="profileEmail">user@example.com</p>
+                    <a href="./pupdate.html" class="btn btn-secondary">Edit Profile</a>
+                </div>
+                <div class="profile-details">
+                    <h3>Personal Details</h3>
+                    <div class="detail">
+                        <label>Phone:</label>
+                        <p id="profilePhone">Not provided</p>
+                    </div>
+                    <div class="detail">
+                        <label>Website:</label>
+                        <p id="profileWebsite">Not provided</p>
+                    </div>
+                    <div class="detail">
+                        <label>Address:</label>
+                        <p id="profileAddress">Not provided</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script type="module" src="./profile.js"></script>
+</body>
+</html>
